@@ -13,7 +13,7 @@ Many FPCs are caught in a structural tension. On the one hand, limited participa
 
 The presenter examined the evolution of Nutrire Trento, a local food policy initiative, using a substantive (rather than formal) approach to analyze the functioning of the Food Policy Council (FPC). By identifying 36 key events, they outlined three main phases in the council's development. The initial phase was marked by enthusiasm from diverse stakeholders but also by tensions over representation, particularly around whether to include non-organic producers. The second phase emerged during the COVID-19 pandemic, which acted as a catalyst for renewed engagement and collaboration, leading to innovative experiments in short food supply chains such as ACSA. However, this momentum was disrupted after the 2020 local elections, when political shifts and institutional reshuffling led to decreased support, new conflicts—such as a controversial organic farming referendum—and institutional ambiguity. These developments eroded trust and participation. The presenter concluded by underlining the institutional ambivalence and ambiguity that eroded trust, emphasizing that Food Policy Councils must continuously negotiate power and priorities—and that static representation is not enough.
 
-Download slides
+[Download slides ](https://github.com/FPC-collab/FPC-in-Action-/blob/main/Andreola.pdf)
 
 ***
 
